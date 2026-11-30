@@ -1,0 +1,6 @@
+User-agent: *
+Disallow:
+Disallow: /cgi-bin/
+
+Sitemap: https://www.isfpw.com/sitemap.xml
+Sitemap: https://www.isfpw.com/

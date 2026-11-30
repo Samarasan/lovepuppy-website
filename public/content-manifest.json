@@ -1,0 +1,1488 @@
+{
+  "schemaVersion": "1.0",
+  "inspectedOn": "2026-10-12",
+  "timezone": "Asia/Calcutta",
+  "phase": "discovery-only",
+  "sourceEntry": "https://airo.ai/share/ZHpkcmNocXczczpjMzc6OHBMT1FtOUhGRnF5",
+  "resolvedOrigin": "https://dzdrchqw3s.preview.c37.airoapp.ai",
+  "brand": {
+    "verifiedName": "International Society for Functional & Precision Wellness",
+    "verifiedShortName": "ISFPW",
+    "evidence": "Source document title, headings and shared navigation; not inferred from poster.",
+    "logoConfirmation": "Attached emblem visually reads ISFPM. Confirm final logo/acronym; preserve asset colours and proportions."
+  },
+  "statusDefinitions": {
+    "verified": "Text/destination observed in the rendered source; not independent validation of medical or organisational claims.",
+    "unbuilt": "Route opened and its unbuilt placeholder verified; intended page content unavailable.",
+    "proposed": "New design/content proposal; never original source evidence.",
+    "unverified": "Not tested or unavailable."
+  },
+  "pages": [
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/",
+      "proposedRoute": "/",
+      "pageTitle": "ISFPW — International Society for Functional & Precision Wellness",
+      "contentStatus": "verified",
+      "exactPlaceholderCopy": null,
+      "sections": [
+        {
+          "key": "home-1",
+          "originalAnchor": null,
+          "title": "Hero",
+          "purpose": "Introduce the society, scientific scope and two primary journeys.",
+          "exactCopy": "INTERNATIONAL SOCIETY FOR FUNCTIONAL & PRECISION WELLNESS\n\nThe Future of Healthcare Is Personal.\n\nAdvancing the science of functional medicine, nutrition and genomics to shape a more proactive, personalised and evidence-informed approach to preventive healthcare.\n\nExplore Our Mission\nJoin the Community →\nFUNCTIONAL MEDICINE\n·PRECISION NUTRITION\n·GENOMICS\n·PREVENTIVE HEALTHCARE\n·CLINICAL RESEARCH",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Explore Our Mission",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/about",
+              "proposedDestination": "/about",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Join the Community →",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ],
+          "media": []
+        },
+        {
+          "key": "home-2",
+          "originalAnchor": null,
+          "title": "Why ISFPW",
+          "purpose": "Explain the rationale for an integrated preventive-health society.",
+          "exactCopy": "\"Redefining prevention through the science of individuality.\"\n\nHealth is influenced by more than symptoms alone. Genetics, nutrition, metabolism, lifestyle, environmental exposures and the interconnected systems of the body all contribute to individual health outcomes.\n\nThe International Society for Functional & Precision Wellness brings these disciplines into a shared scientific conversation. We aim to foster collaboration among healthcare professionals, researchers, educators and innovators to advance approaches that support earlier risk awareness, individualised health strategies and lifelong wellbeing.\n\nOur focus is to bridge scientific discovery and responsible clinical application, helping shape the next generation of preventive healthcare.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "home-3",
+          "originalAnchor": null,
+          "title": "Scientific Pillars",
+          "purpose": "Summarise the three disciplines without adding clinical claims.",
+          "exactCopy": "Our Three Scientific Pillars\n01\nFunctional Medicine\n\nUnderstanding the interconnected systems of health\n\nExplore systems-based approaches to health that consider underlying contributors, physiological function, lifestyle and environmental influences alongside conventional clinical assessment.\n\n02\nPrecision Nutrition\n\nMoving beyond one-size-fits-all nutrition\n\nAdvance research and education in personalised nutrition, metabolic health, nutritional genomics and evidence-informed dietary strategies tailored to individual needs.\n\n03\nGenomics & Precision Wellness\n\nConnecting biological insights with preventive strategies\n\nPromote responsible applications of genomics, biomarkers, bioinformatics and emerging precision-health research to support informed, individualised approaches to health and wellbeing.",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "Functional Medicine",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/functional-medicine?_v=1791794287078"
+            },
+            {
+              "alt": "Precision Nutrition",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/precision-nutrition?_v=1791794285924"
+            },
+            {
+              "alt": "Genomics & Precision Wellness",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/genomics-precision-wellness?_v=1791794284838"
+            }
+          ]
+        },
+        {
+          "key": "home-4",
+          "originalAnchor": null,
+          "title": "Mission in Action",
+          "purpose": "Describe four areas of society activity.",
+          "exactCopy": "Our Mission in Action\n01\nProfessional Education\n\nSupport lifelong learning through scientific seminars, webinars, workshops and interdisciplinary knowledge exchange.\n\n02\nResearch & Innovation\n\nEncourage collaborative research, responsible innovation and translation of scientific evidence into practice.\n\n03\nGlobal Collaboration\n\nConnect clinicians, scientists, nutrition experts and healthcare innovators across disciplines and regions.\n\n04\nPreventive Health\n\nPromote informed approaches to early risk awareness, health optimisation and lifelong wellbeing.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "home-5",
+          "originalAnchor": null,
+          "title": "Who We Serve",
+          "purpose": "Identify the six professional audience groups.",
+          "exactCopy": "WHO WE SERVE\n\nA multidisciplinary community united by science.\n\nISFPW is designed to bring together a multidisciplinary community of professionals united by a shared commitment to advancing preventive healthcare.\n\n01\nPhysicians and clinicians\n02\nClinical geneticists and genetic counsellors\n03\nNutritionists and dietitians\n04\nFunctional medicine and preventive healthcare practitioners\n05\nBiomedical scientists and researchers\n06\nHealthcare educators, innovators and institutional partners",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "home-6",
+          "originalAnchor": null,
+          "title": "Global Vision",
+          "purpose": "Explain collaboration and invite membership or partnership.",
+          "exactCopy": "BE PART OF THE CONVERSATION SHAPING PRECISION WELLNESS.\n\nOne scientific community. Multiple disciplines. A shared vision for better health.\n\nWe believe the next era of preventive healthcare will be shaped by collaboration across disciplines, stronger scientific literacy and responsible use of individual biological information.\n\nISFPW seeks to contribute to that future by creating opportunities for knowledge exchange, professional development, research collaboration and international dialogue.\n\nExplore Membership\nPartner With ISFPW",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Explore Membership",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Partner With ISFPW",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+              "proposedDestination": "/contact",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ],
+          "media": []
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Explore Our Mission",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/about",
+          "proposedDestination": "/about",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Join the Community →",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Explore Membership",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Partner With ISFPW",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+          "proposedDestination": "/contact",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        }
+      ],
+      "media": [
+        {
+          "alt": "Functional Medicine",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/functional-medicine?_v=1791794287078",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        },
+        {
+          "alt": "Precision Nutrition",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/precision-nutrition?_v=1791794285924",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        },
+        {
+          "alt": "Genomics & Precision Wellness",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/genomics-precision-wellness?_v=1791794284838",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        }
+      ],
+      "forms": [],
+      "originalAnchors": [],
+      "interactionBehavior": "Shared internal navigation and footer; semantic headings and section sequence observed.",
+      "proposedContent": []
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/about",
+      "proposedRoute": "/about",
+      "pageTitle": "About ISFPW — International Society for Functional & Precision Wellness",
+      "contentStatus": "verified",
+      "exactPlaceholderCopy": null,
+      "sections": [
+        {
+          "key": "about-1",
+          "originalAnchor": null,
+          "title": "About hero",
+          "purpose": "Introduce the society and its integrated vision.",
+          "exactCopy": "ABOUT ISFPW\n\nAdvancing an Integrated Vision of Health\n\nThe International Society for Functional & Precision Wellness is envisioned as a multidisciplinary scientific society dedicated to advancing the integration of functional medicine, nutrition science and genomics in preventive healthcare.",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "ISFPW international scientific community",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/about/hero?_v=1791795284337",
+              "status": "observed-url",
+              "rights": "unverified",
+              "downloaded": false
+            }
+          ]
+        },
+        {
+          "key": "about-2",
+          "originalAnchor": null,
+          "title": "Founding Vision",
+          "purpose": "Preserve the founding rationale and evidence-informed positioning.",
+          "exactCopy": "OUR FOUNDING VISION\n\nThe International Society for Functional & Precision Wellness (ISFPW) was founded on a conviction that the future of healthcare lies not in treating disease after it emerges, but in understanding the unique biological, nutritional and environmental factors that shape each individual's health trajectory.\n\nEstablished to serve as a global home for professionals working at the intersection of functional medicine, precision nutrition and genomics, ISFPW brings together clinicians, researchers, educators and innovators who share a commitment to evidence-informed, personalised approaches to health and wellbeing.\n\nWe are guided by the belief that scientific rigour and clinical compassion are not in tension — they are complementary. Our work is grounded in peer-reviewed science, responsible innovation and a deep respect for the complexity of human biology.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "about-3",
+          "originalAnchor": null,
+          "title": "Mission and Vision",
+          "purpose": "State the society mission and vision verbatim.",
+          "exactCopy": "MISSION\n\nTo advance the science and practice of functional and precision wellness by fostering education, research and collaboration across disciplines and borders.\n\nVISION\n\nA world in which personalised, preventive and evidence-informed healthcare is accessible to all — guided by the best available science and delivered with clinical excellence.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "about-4",
+          "originalAnchor": null,
+          "title": "Core Values",
+          "purpose": "Present six organisational commitments.",
+          "exactCopy": "Our Core Values\n01\nScientific Rigour\n\nWe uphold the highest standards of evidence in all our educational and research activities.\n\n02\nClinical Compassion\n\nWe believe that science must be guided by a deep respect for the individuals it serves.\n\n03\nInterdisciplinary Collaboration\n\nWe bring together diverse disciplines in the shared pursuit of better health outcomes.\n\n04\nResponsible Innovation\n\nWe embrace emerging science while maintaining a commitment to ethical and responsible application.\n\n05\nGlobal Perspective\n\nWe recognise that the challenges of preventive health are universal and require global solutions.\n\n06\nEquitable Access\n\nWe are committed to ensuring that the benefits of precision and functional medicine reach all communities.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "about-5",
+          "originalAnchor": "leadership",
+          "title": "Our Team",
+          "purpose": "Identify six leaders, roles, qualifications and affiliations.",
+          "exactCopy": "Our Team\n\nISFPW is led by a dedicated team of clinicians, researchers and wellness professionals committed to advancing functional and precision medicine globally.\n\nDJ\nDr Janani Dakshina Moorthy\n\nCo-Founder & President, ISFPW\n\nClinical Geneticist\n\nDirector, Geneaura\n\nMP\nMs. PM. Sneha\n\nCo-Founder & Vice President, ISFPW\n\nFunctional Nutritionist\n\nFounder, SIHA Wellness / The Daily Rituals\n\nMP\nMs. Preethi Sundar, CGC\n\nSecretary & Treasurer, ISFPW\n\nSenior Genetic Counselor\n\nGene Aura\n\nMK\nMs. K.B. Gayathri\n\nHead of Outreach & Collaborations, ISFPW\n\nClinical Dietitian & Certified Functional Nutritionist\n\nMP\nMs. Priyadharshini Krishnan\n\nHead of Research & Social Media, ISFPW\n\nLead Genetic Counselor\n\nGene Aura\n\nDA\nDr Akshai D Kolagani\n\nHonorary Vice President, ISFPW\n\nMBBS DA",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "about-6",
+          "originalAnchor": null,
+          "title": "What We Do",
+          "purpose": "Explain four activities and their scope.",
+          "exactCopy": "What We Do\n01\nAdvance Scientific Knowledge\n\nWe support and disseminate research that advances the evidence base for functional medicine, precision nutrition and genomics in clinical practice.\n\n02\nEducate Professionals\n\nWe provide rigorous, evidence-informed education for clinicians, researchers and allied health professionals through seminars, workshops and certificate programmes.\n\n03\nBuild Global Community\n\nWe connect professionals across disciplines and borders, fostering collaboration and the exchange of knowledge and best practice.\n\n04\nShape the Future of Prevention\n\nWe engage with policymakers, institutions and industry to promote the responsible integration of precision and functional medicine into preventive healthcare systems.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "about-7",
+          "originalAnchor": null,
+          "title": "Join ISFPW",
+          "purpose": "Provide the page-specific invitation and next-step links.",
+          "exactCopy": "Become part of a global community advancing the future of personalised, preventive health.\nJoin ISFPW\nContact Us",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Join ISFPW",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Contact Us",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+              "proposedDestination": "/contact",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ],
+          "media": []
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Join ISFPW",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Contact Us",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+          "proposedDestination": "/contact",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        }
+      ],
+      "media": [
+        {
+          "alt": "ISFPW international scientific community",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/about/hero?_v=1791795284337",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        }
+      ],
+      "forms": [],
+      "originalAnchors": [
+        "leadership"
+      ],
+      "interactionBehavior": "Shared internal navigation and footer; semantic headings and section sequence observed.",
+      "proposedContent": []
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars",
+      "proposedRoute": "/pillars",
+      "pageTitle": "Scientific Pillars — ISFPW",
+      "contentStatus": "verified",
+      "exactPlaceholderCopy": null,
+      "sections": [
+        {
+          "key": "pillars-1",
+          "originalAnchor": null,
+          "title": "Pillars hero",
+          "purpose": "Orient the reader and offer three in-page discipline links.",
+          "exactCopy": "SCIENTIFIC PILLARS\n\nThree Disciplines. One Integrated Vision.\n\nISFPW is built on three interconnected scientific pillars that together form the foundation of a more personalised, proactive and evidence-informed approach to preventive healthcare.\n\n01\nFunctional Medicine\n02\nPrecision Nutrition\n03\nGenomics & Precision Wellness",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "01\nFunctional Medicine",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#functional-medicine",
+              "proposedDestination": "/pillars#functional-medicine",
+              "status": "verified",
+              "behavior": "In-page/cross-page fragment link; target presence audited separately."
+            },
+            {
+              "label": "02\nPrecision Nutrition",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#precision-nutrition",
+              "proposedDestination": "/pillars#precision-nutrition",
+              "status": "verified",
+              "behavior": "In-page/cross-page fragment link; target presence audited separately."
+            },
+            {
+              "label": "03\nGenomics & Precision Wellness",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#genomics-precision-wellness",
+              "proposedDestination": "/pillars#genomics-precision-wellness",
+              "status": "verified",
+              "behavior": "In-page/cross-page fragment link; target presence audited separately."
+            }
+          ],
+          "media": [
+            {
+              "alt": "Functional Medicine",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/functional-medicine-detail?_v=1791795791898"
+            },
+            {
+              "alt": "Precision Nutrition",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/precision-nutrition-detail?_v=1791795789471"
+            },
+            {
+              "alt": "Genomics & Precision Wellness",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/genomics-detail?_v=1791795790947"
+            }
+          ]
+        },
+        {
+          "key": "pillars-2",
+          "originalAnchor": "functional-medicine",
+          "title": "Functional Medicine",
+          "purpose": "Preserve the definition, scope, paragraphs and six focus areas.",
+          "exactCopy": "01\nFunctional Medicine\n\nUnderstanding the interconnected systems of health\n\nFunctional medicine is a systems-oriented approach to healthcare that seeks to identify and address the underlying contributors to disease and dysfunction, rather than focusing solely on the management of symptoms.\n\nRather than treating isolated symptoms, functional medicine examines the complex interactions between genetics, environment, lifestyle, nutrition and physiological systems. It recognises that the same disease may have different root causes in different individuals, and that the same underlying imbalance may manifest as different conditions.\n\nISFPW supports the advancement of functional medicine through scientific education, collaborative research and the development of evidence-informed frameworks that can be responsibly integrated into clinical practice.\n\nOur work in this pillar encompasses systems biology, the gut-brain axis, hormonal health, immune function, metabolic health and the role of environmental exposures in shaping long-term health outcomes.\n\nKEY FOCUS AREAS\n\n01\nSystems biology and physiological interconnection\n02\nRoot-cause assessment and clinical investigation\n03\nGut microbiome and digestive health\n04\nHormonal and endocrine health\n05\nImmune function and inflammatory pathways\n06\nEnvironmental and lifestyle contributors to disease",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "Functional Medicine",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/functional-medicine-detail?_v=1791795791898"
+            }
+          ]
+        },
+        {
+          "key": "pillars-3",
+          "originalAnchor": "precision-nutrition",
+          "title": "Precision Nutrition",
+          "purpose": "Preserve the definition, scope, paragraphs and six focus areas.",
+          "exactCopy": "02\nPrecision Nutrition\n\nMoving beyond one-size-fits-all nutrition\n\nPrecision nutrition recognises that individual responses to food, nutrients and dietary patterns are shaped by a complex interplay of genetics, metabolism, microbiome composition, lifestyle and environmental factors.\n\nConventional dietary guidelines are designed for populations, not individuals. Precision nutrition moves beyond this paradigm by integrating biological, behavioural and contextual data to develop nutritional strategies tailored to the unique needs of each person.\n\nISFPW advances research and education in nutritional genomics, metabolic phenotyping, microbiome science and the clinical application of personalised dietary interventions. We aim to bridge the gap between emerging nutritional science and responsible, evidence-informed clinical practice.\n\nOur work in this pillar spans the full spectrum from basic nutritional biochemistry to the clinical translation of precision dietary strategies for metabolic health, chronic disease prevention and performance optimisation.\n\nKEY FOCUS AREAS\n\n01\nNutritional genomics and nutrigenomics\n02\nMetabolic phenotyping and biomarker assessment\n03\nMicrobiome science and dietary modulation\n04\nPersonalised dietary intervention design\n05\nMetabolic health and chronic disease prevention\n06\nClinical translation of nutritional research",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "Precision Nutrition",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/precision-nutrition-detail?_v=1791795789471"
+            }
+          ]
+        },
+        {
+          "key": "pillars-4",
+          "originalAnchor": "genomics-precision-wellness",
+          "title": "Genomics & Precision Wellness",
+          "purpose": "Preserve the definition, scope, paragraphs and six focus areas.",
+          "exactCopy": "03\nGenomics & Precision Wellness\n\nConnecting biological insights with preventive strategies\n\nGenomics and precision wellness represent the frontier of personalised healthcare — using individual biological data to inform proactive, targeted strategies for health optimisation and disease prevention.\n\nAdvances in genomics, epigenomics, proteomics and bioinformatics are transforming our understanding of individual health risk, biological ageing and the mechanisms underlying chronic disease. Precision wellness applies these insights to support informed, proactive approaches to health.\n\nISFPW promotes responsible applications of genomic and precision health technologies in clinical and research settings. We are committed to ensuring that the translation of these advances is guided by scientific rigour, ethical responsibility and a commitment to equitable access.\n\nOur work in this pillar encompasses genetic risk assessment, epigenetic health markers, pharmacogenomics, biological age measurement and the integration of multi-omic data into personalised wellness strategies.\n\nKEY FOCUS AREAS\n\n01\nGenetic risk assessment and interpretation\n02\nEpigenomics and biological age markers\n03\nPharmacogenomics and personalised therapeutics\n04\nMulti-omic data integration\n05\nBioinformatics and precision health analytics\n06\nEthical and equitable applications of genomic science",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "Genomics & Precision Wellness",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/genomics-detail?_v=1791795790947"
+            }
+          ]
+        },
+        {
+          "key": "pillars-5",
+          "originalAnchor": null,
+          "title": "Integration",
+          "purpose": "Explain how the three disciplines connect.",
+          "exactCopy": "The Power of Integration\n\nWhile each pillar represents a distinct scientific discipline, the true power of ISFPW's approach lies in their integration. Functional medicine provides the clinical framework; precision nutrition addresses the dietary and metabolic dimension; genomics and precision wellness contribute the biological blueprint.\n\nTogether, these three pillars enable a more complete picture of individual health — one that is proactive rather than reactive, personalised rather than generic, and grounded in the best available scientific evidence.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "pillars-6",
+          "originalAnchor": null,
+          "title": "Explore more",
+          "purpose": "Route the reader to education and membership.",
+          "exactCopy": "Explore our education programmes and research initiatives across all three pillars.\nEducation & Research\nJoin ISFPW",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Education & Research",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+              "proposedDestination": "/education",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Join ISFPW",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ],
+          "media": []
+        }
+      ],
+      "ctas": [
+        {
+          "label": "01\nFunctional Medicine",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#functional-medicine",
+          "proposedDestination": "/pillars#functional-medicine",
+          "status": "verified",
+          "behavior": "In-page/cross-page fragment link; target presence audited separately."
+        },
+        {
+          "label": "02\nPrecision Nutrition",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#precision-nutrition",
+          "proposedDestination": "/pillars#precision-nutrition",
+          "status": "verified",
+          "behavior": "In-page/cross-page fragment link; target presence audited separately."
+        },
+        {
+          "label": "03\nGenomics & Precision Wellness",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#genomics-precision-wellness",
+          "proposedDestination": "/pillars#genomics-precision-wellness",
+          "status": "verified",
+          "behavior": "In-page/cross-page fragment link; target presence audited separately."
+        },
+        {
+          "label": "Education & Research",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+          "proposedDestination": "/education",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Join ISFPW",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        }
+      ],
+      "media": [
+        {
+          "alt": "Functional Medicine",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/functional-medicine-detail?_v=1791795791898",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        },
+        {
+          "alt": "Precision Nutrition",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/precision-nutrition-detail?_v=1791795789471",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        },
+        {
+          "alt": "Genomics & Precision Wellness",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pillars/genomics-detail?_v=1791795790947",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        }
+      ],
+      "forms": [],
+      "originalAnchors": [
+        "functional-medicine",
+        "precision-nutrition",
+        "genomics-precision-wellness"
+      ],
+      "interactionBehavior": "Shared internal navigation and footer; semantic headings and section sequence observed.",
+      "proposedContent": []
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+      "proposedRoute": "/education",
+      "pageTitle": "Education & Research — ISFPW",
+      "contentStatus": "verified",
+      "exactPlaceholderCopy": null,
+      "sections": [
+        {
+          "key": "education-1",
+          "originalAnchor": null,
+          "title": "Education hero",
+          "purpose": "Introduce the professional education and research offer.",
+          "exactCopy": "EDUCATION & RESEARCH\n\nBuilding the Evidence Base for Personalised Health\n\nISFPW advances professional knowledge and scientific understanding through rigorous education programmes, collaborative research initiatives and the dissemination of evidence-informed insights across the global health community.",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "ISFPW education seminar healthcare professionals",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/education/hero?_v=1791796270388",
+              "status": "observed-url",
+              "rights": "unverified",
+              "downloaded": false
+            }
+          ]
+        },
+        {
+          "key": "education-2",
+          "originalAnchor": null,
+          "title": "Education Programmes",
+          "purpose": "Describe four formats, delivery modes and durations.",
+          "exactCopy": "Education Programmes\n\nOur educational offerings are designed for clinicians, researchers, nutritionists, scientists and allied health professionals who are committed to advancing their understanding of functional medicine, precision nutrition and genomics.\n\n01\nIn-person & Online\nHalf-day to full-day\nScientific Seminars\n\nIn-depth seminars led by leading experts in functional medicine, precision nutrition and genomics. Designed for practitioners seeking rigorous, evidence-based continuing professional development.\n\n02\nOnline\n60–90 minutes\nWebinar Series\n\nRegular live and on-demand webinars covering emerging research, clinical applications and scientific debates across our three core pillars. Accessible to members worldwide.\n\n03\nIn-person\n1–2 days\nWorkshops & Masterclasses\n\nIntensive small-group workshops providing hands-on learning in areas such as nutritional genomics, functional assessment protocols, and the clinical interpretation of precision health data.\n\n04\nOnline & Blended\n6–12 weeks\nCertificate Programmes\n\nStructured learning pathways leading to ISFPW certificates of completion in functional medicine foundations, precision nutrition science and genomics in clinical practice.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "education-3",
+          "originalAnchor": null,
+          "title": "Research and Collaboration",
+          "purpose": "Describe four research activities.",
+          "exactCopy": "Research & Collaboration\n\nISFPW facilitates and supports collaborative research that advances the scientific evidence base for functional and precision medicine. We connect researchers, clinicians and institutions across disciplines and borders.\n\nCollaborative Research Initiatives\n\nWe facilitate multi-institutional research projects that bring together scientists and clinicians to investigate the mechanisms and clinical applications of functional and precision medicine approaches.\n\nResearch Grants & Funding\n\nISFPW supports early-career and established researchers through grant programmes and funding partnerships aimed at advancing high-quality, peer-reviewed research in our core scientific areas.\n\nPublications & White Papers\n\nWe publish scientific white papers, position statements and evidence reviews that synthesise current research and provide guidance for clinicians and policymakers working in precision and functional health.\n\nResearch Network\n\nOur global research network connects investigators across institutions and disciplines, facilitating data sharing, collaborative study design and the translation of research findings into clinical practice.",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "ISFPW research collaboration",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/education/research?_v=1791796269721",
+              "status": "observed-url",
+              "rights": "unverified",
+              "downloaded": false
+            }
+          ]
+        },
+        {
+          "key": "education-4",
+          "originalAnchor": null,
+          "title": "Upcoming Programmes",
+          "purpose": "Present four programme titles, dates, formats, descriptions and interest links.",
+          "exactCopy": "Upcoming Programmes\nFebruary 2027\nFoundations of Functional Medicine\nCertificate Programme\n\nA structured introduction to the principles, frameworks and clinical applications of functional medicine for healthcare professionals.\n\nOnline · 8 weeks\nRegister Interest\nMarch 2027\nNutritional Genomics in Clinical Practice\nWorkshop\n\nAn intensive workshop exploring the clinical interpretation and application of nutrigenomic data in personalised dietary planning.\n\nIn-person · 2 days\nRegister Interest\nApril 2027\nPrecision Wellness: From Data to Practice\nSeminar\n\nA scientific seminar examining how multi-omic data, wearable technology and biomarker assessment can be integrated into preventive health practice.\n\nOnline · Half-day\nRegister Interest\nMay 2027\nThe Gut-Brain Axis: Clinical Implications\nWebinar\n\nA live webinar exploring the latest research on the gut-brain connection and its relevance for functional and integrative clinical practice.\n\nOnline · 90 minutes\nRegister Interest",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ],
+          "media": []
+        },
+        {
+          "key": "education-5",
+          "originalAnchor": null,
+          "title": "Join ISFPW",
+          "purpose": "Provide the page-specific invitation and next-step links.",
+          "exactCopy": "Stay informed about upcoming education programmes and research opportunities.\n\nISFPW members receive priority access to all education programmes, research publications and webinar recordings. Join our global community to advance your professional knowledge.\n\nExplore Membership\nContact Us",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Explore Membership",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Contact Us",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+              "proposedDestination": "/contact",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ],
+          "media": []
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Register Interest",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Register Interest",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Register Interest",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Register Interest",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Explore Membership",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+          "proposedDestination": "/membership",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        },
+        {
+          "label": "Contact Us",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+          "proposedDestination": "/contact",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        }
+      ],
+      "media": [
+        {
+          "alt": "ISFPW education seminar healthcare professionals",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/education/hero?_v=1791796270388",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        },
+        {
+          "alt": "ISFPW research collaboration",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/education/research?_v=1791796269721",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        }
+      ],
+      "forms": [],
+      "originalAnchors": [],
+      "interactionBehavior": "Shared internal navigation and footer; semantic headings and section sequence observed.",
+      "proposedContent": []
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/events",
+      "proposedRoute": "/events",
+      "pageTitle": "ISFPW",
+      "contentStatus": "unbuilt",
+      "exactPlaceholderCopy": "This page isn't built yet\nEvents is planned for your project. Ready to build it now?\nGo Back\nOpen app in builder",
+      "sections": [],
+      "ctas": [],
+      "media": [],
+      "forms": [],
+      "originalAnchors": [],
+      "interactionBehavior": "Unbuilt modal overlays the shared shell; Go Back returns to the previous route. Open app in builder was not activated.",
+      "proposedContent": [
+        {
+          "status": "proposed",
+          "title": "Events & Conferences",
+          "purpose": "Fill the unbuilt route using related verified programme information under the user’s follow-up instruction.",
+          "sourceUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+          "sourceSection": "Upcoming Programmes",
+          "exactCopy": "Upcoming Programmes\nFebruary 2027\nFoundations of Functional Medicine\nCertificate Programme\n\nA structured introduction to the principles, frameworks and clinical applications of functional medicine for healthcare professionals.\n\nOnline · 8 weeks\nRegister Interest\nMarch 2027\nNutritional Genomics in Clinical Practice\nWorkshop\n\nAn intensive workshop exploring the clinical interpretation and application of nutrigenomic data in personalised dietary planning.\n\nIn-person · 2 days\nRegister Interest\nApril 2027\nPrecision Wellness: From Data to Practice\nSeminar\n\nA scientific seminar examining how multi-omic data, wearable technology and biomarker assessment can be integrated into preventive health practice.\n\nOnline · Half-day\nRegister Interest\nMay 2027\nThe Gut-Brain Axis: Clinical Implications\nWebinar\n\nA live webinar exploring the latest research on the gut-brain connection and its relevance for functional and integrative clinical practice.\n\nOnline · 90 minutes\nRegister Interest",
+          "copyPolicy": "Reuse these four programme records unchanged. Do not call them conferences, add dates, prices, locations or accreditation, or add standalone detail pages.",
+          "ctas": [
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            },
+            {
+              "label": "Register Interest",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+              "proposedDestination": "/membership",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+      "proposedRoute": "/membership",
+      "pageTitle": "Membership — International Society for Functional & Precision Wellness",
+      "contentStatus": "verified",
+      "exactPlaceholderCopy": null,
+      "sections": [
+        {
+          "key": "membership-1",
+          "originalAnchor": null,
+          "title": "Membership hero",
+          "purpose": "Introduce the professional community.",
+          "exactCopy": "MEMBERSHIP\n\nJoin a Global Community of Wellness Pioneers\n\nBecome part of the International Society for Functional & Precision Wellness — connecting clinicians, researchers, educators and innovators advancing the science of personalised, preventive health.",
+          "status": "verified",
+          "ctas": [],
+          "media": [
+            {
+              "alt": "Global health professionals collaborating",
+              "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/membership/hero?_v=1791796746992",
+              "status": "observed-url",
+              "rights": "unverified",
+              "downloaded": false
+            }
+          ]
+        },
+        {
+          "key": "membership-2",
+          "originalAnchor": null,
+          "title": "Why join ISFPW",
+          "purpose": "Explain membership value and eligibility context.",
+          "exactCopy": "WHY JOIN ISFPW\n\nISFPW membership connects you with a multidisciplinary global network at the forefront of functional medicine, precision nutrition and genomics. Whether you are a practising clinician, academic researcher, allied health professional or student, membership provides access to cutting-edge education, collaborative research opportunities and a community committed to evidence-informed practice.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "membership-3",
+          "originalAnchor": null,
+          "title": "Member benefits",
+          "purpose": "Preserve six stated benefit groups.",
+          "exactCopy": "Member Benefits at a Glance\nContinuing Education\n\nAccess seminars, webinars, workshops and certificate programmes designed for busy professionals.\n\nGlobal Network\n\nConnect with peers, mentors and collaborators across disciplines and continents.\n\nResearch Access\n\nStay current with curated research summaries, position papers and ISFPW publications.\n\nCommunity & Events\n\nParticipate in conferences, special interest groups and exclusive member-only forums.\n\nRecognition\n\nEarn credentials, certificates and post-nominal designations recognised by the global community.\n\nCollaboration\n\nContribute to research initiatives, working groups and the development of clinical guidelines.",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "membership-4",
+          "originalAnchor": "tiers",
+          "title": "Membership categories",
+          "purpose": "Compare four categories, audiences and all benefits.",
+          "exactCopy": "Membership Categories\n01\nStudent Member\n\nStudents enrolled in accredited health, medicine, nutrition or life sciences programmes\n\nAccess to ISFPW webinar library and recorded seminars\nDiscounted registration for ISFPW conferences and workshops\nStudent networking forum and mentorship connections\nISFPW Student Member digital certificate\nApply as Student Member\n02\nAssociate Member\n\nAllied health professionals, wellness practitioners and early-career clinicians\n\nFull access to ISFPW educational resources and publications\nPreferential rates for all ISFPW events and certificate programmes\nListing in the ISFPW professional directory\nParticipation in special interest groups and working groups\nISFPW Associate Member digital certificate\nApply as Associate Member\n03\nFull Member\n\nQualified clinicians, researchers and academics with recognised credentials in relevant disciplines\n\nAll Associate Member benefits\nVoting rights and eligibility for committee positions\nPriority access to collaborative research initiatives and grant opportunities\nCo-authorship opportunities in ISFPW publications and position papers\nFeatured listing in the ISFPW global practitioner directory\nISFPW Full Member digital certificate and use of post-nominal designation\nApply as Full Member\n04\nInstitutional Member\n\nUniversities, research institutes, clinics and healthcare organisations\n\nUp to 10 individual staff memberships under one institutional account\nInstitutional listing and logo on the ISFPW website\nPriority partnership and collaboration opportunities\nComplimentary delegate passes to the annual ISFPW conference\nCo-branding opportunities on ISFPW educational materials\nApply as Institutional Member",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Apply as Student Member",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+              "proposedDestination": "/membership#apply",
+              "status": "verified",
+              "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+            },
+            {
+              "label": "Apply as Associate Member",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+              "proposedDestination": "/membership#apply",
+              "status": "verified",
+              "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+            },
+            {
+              "label": "Apply as Full Member",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+              "proposedDestination": "/membership#apply",
+              "status": "verified",
+              "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+            },
+            {
+              "label": "Apply as Institutional Member",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+              "proposedDestination": "/membership#apply",
+              "status": "verified",
+              "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+            }
+          ],
+          "media": []
+        },
+        {
+          "key": "membership-5",
+          "originalAnchor": "apply",
+          "title": "Membership application form",
+          "purpose": "Collect an expression of interest; preserve the five-working-day statement.",
+          "exactCopy": "Apply for Membership\n\nComplete the form below to express your interest in ISFPW membership. Our team will review your application and be in touch within 5 working days.\n\nFull Name *\nEmail Address *\nProfession / Speciality *\nOrganisation / Institution\nMembership Category *\nSelect a membership category\nStudent Member\nAssociate Member\nFull Member\nInstitutional Member\nTell us about your background and interest in ISFPW\nSubmit Application",
+          "status": "verified",
+          "ctas": [],
+          "media": []
+        },
+        {
+          "key": "membership-6",
+          "originalAnchor": null,
+          "title": "Contact for membership questions",
+          "purpose": "Route membership enquiries to Contact.",
+          "exactCopy": "Have questions about membership?\n\nOur team is happy to help you find the right membership category for your background and goals.\n\nContact Us",
+          "status": "verified",
+          "ctas": [
+            {
+              "label": "Contact Us",
+              "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+              "proposedDestination": "/contact",
+              "status": "verified",
+              "behavior": "Internal navigation; destination availability recorded in route inventory."
+            }
+          ],
+          "media": []
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Apply as Student Member",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+          "proposedDestination": "/membership#apply",
+          "status": "verified",
+          "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+        },
+        {
+          "label": "Apply as Associate Member",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+          "proposedDestination": "/membership#apply",
+          "status": "verified",
+          "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+        },
+        {
+          "label": "Apply as Full Member",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+          "proposedDestination": "/membership#apply",
+          "status": "verified",
+          "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+        },
+        {
+          "label": "Apply as Institutional Member",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+          "proposedDestination": "/membership#apply",
+          "status": "verified",
+          "behavior": "Updates URL to #apply and selects the corresponding category; all four category selections verified. Submission not tested."
+        },
+        {
+          "label": "Contact Us",
+          "originalDestination": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+          "proposedDestination": "/contact",
+          "status": "verified",
+          "behavior": "Internal navigation; destination availability recorded in route inventory."
+        }
+      ],
+      "media": [
+        {
+          "alt": "Global health professionals collaborating",
+          "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/pages/membership/hero?_v=1791796746992",
+          "status": "observed-url",
+          "rights": "unverified",
+          "downloaded": false
+        }
+      ],
+      "forms": [
+        {
+          "fields": [
+            {
+              "name": "_gotcha",
+              "options": null,
+              "placeholder": null,
+              "required": false,
+              "tag": "INPUT",
+              "type": "text"
+            },
+            {
+              "name": "name",
+              "options": null,
+              "placeholder": "Dr Jane Smith",
+              "required": true,
+              "tag": "INPUT",
+              "type": "text"
+            },
+            {
+              "name": "email",
+              "options": null,
+              "placeholder": "jane@example.com",
+              "required": true,
+              "tag": "INPUT",
+              "type": "email"
+            },
+            {
+              "name": "profession",
+              "options": null,
+              "placeholder": "e.g. Clinical Geneticist, Nutritionist",
+              "required": true,
+              "tag": "INPUT",
+              "type": "text"
+            },
+            {
+              "name": "organisation",
+              "options": null,
+              "placeholder": "e.g. University of Melbourne",
+              "required": false,
+              "tag": "INPUT",
+              "type": "text"
+            },
+            {
+              "name": "tier",
+              "options": [
+                "Select a membership category",
+                "Student Member",
+                "Associate Member",
+                "Full Member",
+                "Institutional Member"
+              ],
+              "placeholder": null,
+              "required": true,
+              "tag": "SELECT",
+              "type": "select-one"
+            },
+            {
+              "name": "message",
+              "options": null,
+              "placeholder": "Briefly describe your professional background, current role and what you hope to gain from ISFPW membership…",
+              "required": false,
+              "tag": "TEXTAREA",
+              "type": "textarea"
+            },
+            {
+              "name": "",
+              "options": null,
+              "placeholder": null,
+              "required": false,
+              "tag": "BUTTON",
+              "type": "submit"
+            }
+          ],
+          "text": "Full Name *\nEmail Address *\nProfession / Speciality *\nOrganisation / Institution\nMembership Category *\nSelect a membership category\nStudent Member\nAssociate Member\nFull Member\nInstitutional Member\nTell us about your background and interest in ISFPW\nSubmit Application"
+        }
+      ],
+      "originalAnchors": [
+        "tiers",
+        "apply",
+        "mem-name",
+        "mem-email",
+        "mem-profession",
+        "mem-org",
+        "mem-tier",
+        "mem-message"
+      ],
+      "interactionBehavior": "Shared internal navigation and footer; semantic headings and section sequence observed.",
+      "proposedContent": [],
+      "formInspection": {
+        "categoryChecks": [
+          {
+            "label": "Apply as Student Member",
+            "url": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+            "selected": "Student Member"
+          },
+          {
+            "label": "Apply as Associate Member",
+            "url": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+            "selected": "Associate Member"
+          },
+          {
+            "label": "Apply as Full Member",
+            "url": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+            "selected": "Full Member"
+          },
+          {
+            "label": "Apply as Institutional Member",
+            "url": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#apply",
+            "selected": "Institutional Member"
+          }
+        ],
+        "formDetails": [
+          {
+            "actionAttribute": null,
+            "fields": [
+              {
+                "id": "",
+                "name": "_gotcha",
+                "options": null,
+                "placeholder": null,
+                "required": false,
+                "type": "text"
+              },
+              {
+                "id": "mem-name",
+                "label": "Full Name *",
+                "name": "name",
+                "options": null,
+                "placeholder": "Dr Jane Smith",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "mem-email",
+                "label": "Email Address *",
+                "name": "email",
+                "options": null,
+                "placeholder": "jane@example.com",
+                "required": true,
+                "type": "email"
+              },
+              {
+                "id": "mem-profession",
+                "label": "Profession / Speciality *",
+                "name": "profession",
+                "options": null,
+                "placeholder": "e.g. Clinical Geneticist, Nutritionist",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "mem-org",
+                "label": "Organisation / Institution",
+                "name": "organisation",
+                "options": null,
+                "placeholder": "e.g. University of Melbourne",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "id": "mem-tier",
+                "label": "Membership Category *",
+                "name": "tier",
+                "options": [
+                  {
+                    "disabled": true,
+                    "label": "Select a membership category",
+                    "value": ""
+                  },
+                  {
+                    "disabled": false,
+                    "label": "Student Member",
+                    "value": "Student Member"
+                  },
+                  {
+                    "disabled": false,
+                    "label": "Associate Member",
+                    "value": "Associate Member"
+                  },
+                  {
+                    "disabled": false,
+                    "label": "Full Member",
+                    "value": "Full Member"
+                  },
+                  {
+                    "disabled": false,
+                    "label": "Institutional Member",
+                    "value": "Institutional Member"
+                  }
+                ],
+                "placeholder": null,
+                "required": true,
+                "type": "select-one"
+              },
+              {
+                "id": "mem-message",
+                "label": "Tell us about your background and interest in ISFPW",
+                "name": "message",
+                "options": null,
+                "placeholder": "Briefly describe your professional background, current role and what you hope to gain from ISFPW membership…",
+                "required": false,
+                "type": "textarea"
+              }
+            ],
+            "methodAttribute": null
+          }
+        ],
+        "submissionTested": false
+      }
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+      "proposedRoute": "/contact",
+      "pageTitle": "ISFPW",
+      "contentStatus": "unbuilt",
+      "exactPlaceholderCopy": "This page isn't built yet\nContact is planned for your project. Ready to build it now?\nGo Back\nOpen app in builder",
+      "sections": [],
+      "ctas": [],
+      "media": [],
+      "forms": [],
+      "originalAnchors": [],
+      "interactionBehavior": "Unbuilt modal overlays the shared shell; Go Back returns to the previous route. Open app in builder was not activated.",
+      "proposedContent": [
+        {
+          "status": "proposed",
+          "title": "Contact ISFPW",
+          "exactCopy": "Connect with ISFPW about membership, education, research or collaboration.",
+          "purpose": "Offer a related professional enquiry flow without inventing contact coordinates.",
+          "sourceBasis": [
+            "https://dzdrchqw3s.preview.c37.airoapp.ai/",
+            "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+            "https://dzdrchqw3s.preview.c37.airoapp.ai/membership"
+          ],
+          "fields": [
+            "Full Name",
+            "Email Address",
+            "Enquiry Topic",
+            "Message"
+          ],
+          "topicOptions": [
+            "Membership",
+            "Education",
+            "Research",
+            "Collaboration"
+          ],
+          "deliveryDestination": null,
+          "cta": {
+            "label": "Send Enquiry",
+            "destination": null
+          },
+          "constraint": "Draft UI copy and field model only; destination, success text, response promise and data handling must be supplied before a working form is released."
+        }
+      ]
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/privacy",
+      "proposedRoute": "/privacy",
+      "pageTitle": "ISFPW",
+      "contentStatus": "unbuilt",
+      "exactPlaceholderCopy": "This page isn't built yet\nPrivacy is planned for your project. Ready to build it now?\nGo Back\nOpen app in builder",
+      "sections": [],
+      "ctas": [],
+      "media": [],
+      "forms": [],
+      "originalAnchors": [],
+      "interactionBehavior": "Unbuilt modal overlays the shared shell; Go Back returns to the previous route. Open app in builder was not activated.",
+      "proposedContent": [
+        {
+          "status": "proposed",
+          "title": "Privacy Policy",
+          "exactCopy": null,
+          "purpose": "Reserve a readable legal document layout; obtain approved text. Related scientific copy cannot substitute for legal terms."
+        }
+      ]
+    },
+    {
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/terms",
+      "proposedRoute": "/terms",
+      "pageTitle": "ISFPW",
+      "contentStatus": "unbuilt",
+      "exactPlaceholderCopy": "This page isn't built yet\nTerms is planned for your project. Ready to build it now?\nGo Back\nOpen app in builder",
+      "sections": [],
+      "ctas": [],
+      "media": [],
+      "forms": [],
+      "originalAnchors": [],
+      "interactionBehavior": "Unbuilt modal overlays the shared shell; Go Back returns to the previous route. Open app in builder was not activated.",
+      "proposedContent": [
+        {
+          "status": "proposed",
+          "title": "Terms of Use",
+          "exactCopy": null,
+          "purpose": "Reserve a readable legal document layout; obtain approved text. Related scientific copy cannot substitute for legal terms."
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "footerCopy": "ISFPW\nFUNCTIONAL & PRECISION WELLNESS\n\nAdvancing Science.\nPersonalising Wellness.\nTransforming Prevention.\n\nGLOBAL SCIENTIFIC COMMUNITY\n\nABOUT\nAbout ISFPW\nMission & Vision\nLeadership\nGlobal Partnerships\nSCIENCE\nScientific Pillars\nFunctional Medicine\nPrecision Nutrition\nGenomics & Wellness\nEDUCATION\nEducation & Research\nEvents & Conferences\nWebinars\nPublications\nCOMMUNITY\nMembership\nMember Benefits\nContact\nPartner With Us\n\n© 2026 International Society for Functional & Precision Wellness. All rights reserved.\n\nPrivacy Policy\nTerms of Use",
+    "footerLinks": [
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/",
+        "label": "ISFPW\nFUNCTIONAL & PRECISION WELLNESS",
+        "proposedDestination": "/"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/about",
+        "label": "About ISFPW",
+        "proposedDestination": "/about"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/about#mission",
+        "label": "Mission & Vision",
+        "proposedDestination": "/about#mission"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/about#leadership",
+        "label": "Leadership",
+        "proposedDestination": "/about#leadership"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/about#partnerships",
+        "label": "Global Partnerships",
+        "proposedDestination": "/about#partnerships"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars",
+        "label": "Scientific Pillars",
+        "proposedDestination": "/pillars"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#functional-medicine",
+        "label": "Functional Medicine",
+        "proposedDestination": "/pillars#functional-medicine"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#precision-nutrition",
+        "label": "Precision Nutrition",
+        "proposedDestination": "/pillars#precision-nutrition"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#genomics",
+        "label": "Genomics & Wellness",
+        "proposedDestination": "/pillars#genomics"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+        "label": "Education & Research",
+        "proposedDestination": "/education"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/events",
+        "label": "Events & Conferences",
+        "proposedDestination": "/events"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/education#webinars",
+        "label": "Webinars",
+        "proposedDestination": "/education#webinars"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/education#publications",
+        "label": "Publications",
+        "proposedDestination": "/education#publications"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+        "label": "Membership",
+        "proposedDestination": "/membership"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#benefits",
+        "label": "Member Benefits",
+        "proposedDestination": "/membership#benefits"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+        "label": "Contact",
+        "proposedDestination": "/contact"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact#partnerships",
+        "label": "Partner With Us",
+        "proposedDestination": "/contact#partnerships"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/privacy",
+        "label": "Privacy Policy",
+        "proposedDestination": "/privacy"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/terms",
+        "label": "Terms of Use",
+        "proposedDestination": "/terms"
+      }
+    ],
+    "headerCopy": "ISFPW\nFUNCTIONAL & PRECISION WELLNESS\nHome\nAbout\nPillars\nEducation\nEvents\nMembership\nContact\nJoin ISFPW",
+    "headerLinks": [
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/",
+        "label": "ISFPW\nFUNCTIONAL & PRECISION WELLNESS",
+        "proposedDestination": "/"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/",
+        "label": "Home",
+        "proposedDestination": "/"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/about",
+        "label": "About",
+        "proposedDestination": "/about"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars",
+        "label": "Pillars",
+        "proposedDestination": "/pillars"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+        "label": "Education",
+        "proposedDestination": "/education"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/events",
+        "label": "Events",
+        "proposedDestination": "/events"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+        "label": "Membership",
+        "proposedDestination": "/membership"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+        "label": "Contact",
+        "proposedDestination": "/contact"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+        "label": "Join ISFPW",
+        "proposedDestination": "/membership"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/",
+        "label": "Home",
+        "proposedDestination": "/"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/about",
+        "label": "About",
+        "proposedDestination": "/about"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars",
+        "label": "Pillars",
+        "proposedDestination": "/pillars"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/education",
+        "label": "Education",
+        "proposedDestination": "/education"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/events",
+        "label": "Events",
+        "proposedDestination": "/events"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+        "label": "Membership",
+        "proposedDestination": "/membership"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact",
+        "label": "Contact",
+        "proposedDestination": "/contact"
+      },
+      {
+        "href": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership",
+        "label": "Join ISFPW",
+        "proposedDestination": "/membership"
+      }
+    ],
+    "media": [
+      {
+        "alt": "ISFPW — International Society for Functional & Precision Wellness",
+        "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/logo/horizontal/dark"
+      },
+      {
+        "alt": "ISFPW",
+        "src": "https://dzdrchqw3s.preview.c37.airoapp.ai/airo-assets/images/logo/horizontal/dark"
+      }
+    ],
+    "status": "verified"
+  },
+  "detailRoutes": {
+    "verifiedStandalone": [],
+    "note": "No built source page exposed standalone programme, event, publication or team-profile detail routes. Pillars are sections with fragment links."
+  },
+  "exclusions": [
+    "Poster workshop copy, date, speaker qualifications, venue, QR code, email and phone are not site content evidence.",
+    "Reference-site content, experts, testimonials, logos, fees and accreditation are not transferable facts."
+  ],
+  "anchorAudit": [
+    {
+      "label": "Mission & Vision",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/about#mission",
+      "status": "target-missing",
+      "proposedResolution": "Add #mission to existing Mission and Vision section."
+    },
+    {
+      "label": "Leadership",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/about#leadership",
+      "status": "target-present",
+      "proposedResolution": "Preserve existing target."
+    },
+    {
+      "label": "Global Partnerships",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/about#partnerships",
+      "status": "target-missing",
+      "proposedResolution": "Keep gap explicit; no dedicated source partnership section. A proposed contact collaboration topic may be the future destination."
+    },
+    {
+      "label": "Functional Medicine",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#functional-medicine",
+      "status": "target-present",
+      "proposedResolution": "Preserve existing target."
+    },
+    {
+      "label": "Precision Nutrition",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#precision-nutrition",
+      "status": "target-present",
+      "proposedResolution": "Preserve existing target."
+    },
+    {
+      "label": "Genomics & Wellness",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/pillars#genomics",
+      "status": "target-missing",
+      "proposedResolution": "Retain #genomics alias and point to existing Genomics & Precision Wellness section."
+    },
+    {
+      "label": "Webinars",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/education#webinars",
+      "status": "target-missing",
+      "proposedResolution": "Add #webinars to existing Webinar Series item."
+    },
+    {
+      "label": "Publications",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/education#publications",
+      "status": "target-missing",
+      "proposedResolution": "Add #publications to existing Publications & White Papers item."
+    },
+    {
+      "label": "Member Benefits",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/membership#benefits",
+      "status": "target-missing",
+      "proposedResolution": "Add #benefits to existing Member Benefits section."
+    },
+    {
+      "label": "Partner With Us",
+      "originalUrl": "https://dzdrchqw3s.preview.c37.airoapp.ai/contact#partnerships",
+      "status": "target-content-unavailable",
+      "proposedResolution": "Keep gap explicit; no dedicated source partnership section. A proposed contact collaboration topic may be the future destination."
+    }
+  ]
+}
